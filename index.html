@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 2026학년도 계원예술중학교 미술부 창의·융합 프로젝트: K-1 프로젝트 🚀</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4A90E2;
+            --secondary-color: #50E3C2;
+            --accent-color: #F5A623;
+            --dark-bg: #2C3E50;
+            --light-text: #ECF0F1;
+            --medium-gray: #BDC3C7;
+            --light-gray: #F2F2F2;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-gray);
+            color: var(--dark-bg);
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark-bg) 0%, var(--primary-color) 100%);
+            color: var(--light-text);
+            padding: 2.5em 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.05);
+            transform: rotate(20deg);
+            pointer-events: none;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8em;
+            margin-bottom: 0.2em;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        header p {
+            font-size: 1.3em;
+            font-weight: 300;
+            animation: fadeInUp 1s ease-out 0.5s;
+            animation-fill-mode: both;
+            /* 가독성 개선 */
+            color: var(--light-text); 
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7); 
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2em 0;
+        }
+
+        section {
+            background-color: #fff;
+            margin-bottom: 2em;
+            padding: 2.5em;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--primary-color);
+            font-size: 2.2em;
+            margin-bottom: 1em;
+            text-align: center;
+            position: relative;
+            padding-bottom: 0.5em;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        h3 {
+            color: var(--dark-bg);
+            font-size: 1.6em;
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 10px;
+        }
+
+        p {
+            margin-bottom: 1em;
+            font-size: 1.05em;
+            color: #333;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            background-color: var(--light-gray);
+            margin-bottom: 0.8em;
+            padding: 1em 1.5em;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: background-color 0.2s ease;
+        }
+
+        ul li:hover {
+            background-color: #E8F5FF;
+        }
+
+        ul li strong {
+            color: var(--primary-color);
+            margin-right: 0.5em;
+            flex-shrink: 0;
+        }
+
+        .button-group {
+            text-align: center;
+            margin-top: 3em;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            padding: 1em 2.5em;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            margin: 0 1em;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: all 0.6s;
+        }
+
+        .button:hover::before {
+            left: 100%;
+        }
+
+        .button:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .highlight {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .quote {
+            font-style: italic;
+            background-color: #f9f9f9;
+            border-left: 5px solid var(--secondary-color);
+            padding: 1.5em 2em;
+            margin: 2em 0;
+            border-radius: 8px;
+            color: #555;
+        }
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            margin: 2em 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 4px;
+            height: 100%;
+            background-color: var(--medium-gray);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 2em;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-item-content {
+            width: 45%;
+            padding: 1.5em;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) .timeline-item-content {
+            margin-right: 5%;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-item-content {
+            margin-left: 5%;
+        }
+
+        .timeline-item-content::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+        }
+
+        .timeline-item:nth-child(even) .timeline-item-content::before {
+            border-left: 15px solid #fff;
+            right: -15px;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-item-content::before {
+            border-right: 15px solid #fff;
+            left: -15px;
+        }
+
+        .timeline-item-dot {
+            position: absolute;
+            top: 25px;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            background-color: var(--primary-color);
+            border: 4px solid var(--secondary-color);
+            border-radius: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+
+        .timeline-item h4 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.3em;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2열로 고정 */
+            gap: 2em;
+            margin-top: 2em;
+        }
+
+        .grid-item {
+            background-color: var(--light-gray);
+            padding: 1.8em;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .grid-item h4 {
+            color: var(--primary-color);
+            font-size: 1.4em;
+            margin-top: 0.8em;
+            margin-bottom: 0.5em;
+        }
+
+        .grid-item p {
+            font-size: 0.95em;
+            color: #444;
+        }
+
+        .grid-item .icon {
+            font-size: 3em;
+            color: var(--accent-color);
+            margin-bottom: 0.3em;
+            animation: pulse 1.5s infinite ease-in-out;
+        }
+
+        footer {
+            background-color: var(--dark-bg);
+            color: var(--medium-gray);
+            text-align: center;
+            padding: 2em 0;
+            margin-top: 3em;
+            font-size: 0.9em;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            header p {
+                font-size: 1em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            h3 {
+                font-size: 1.3em;
+            }
+            .timeline::before {
+                left: 20px;
+            }
+            .timeline-item {
+                flex-direction: column !important;
+            }
+            .timeline-item-content {
+                width: calc(100% - 40px);
+                margin-left: 40px !important;
+                margin-right: 0 !important;
+            }
+            .timeline-item-content::before {
+                border-right: 15px solid #fff;
+                left: 25px;
+                right: auto;
+            }
+            .timeline-item-dot {
+                left: 20px;
+                transform: translateX(-50%);
+            }
+            .button {
+                margin: 0.5em 0;
+                width: 80%;
+            }
+            /* 모바일에서 timeline-item의 방향을 다시 ltr로 설정 */
+            .timeline-item:nth-child(even) {
+                flex-direction: column !important; 
+            }
+            .timeline-item:nth-child(even) .timeline-item-content {
+                margin-right: 0 !important;
+                margin-left: 40px !important; /* 일관된 마진 유지 */
+            }
+            .timeline-item:nth-child(even) .timeline-item-content::before {
+                border-right: 15px solid #fff; /* 왼쪽으로 화살표 */
+                border-left: none; /* 기존 left 화살표 제거 */
+                left: 25px;
+                right: auto;
+            }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Scroll Animation (Simple) */
+        .fade-in-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5em;
+            margin-top: 2em;
+        }
+
+        .image-gallery img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Modal for image enlargement */
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed; /* Stay in place */
+            z-index: 1000; /* Sit on top */
+            padding-top: 60px; /* Location of the box */
+            left: 0;
+            top: 0;
+            width: 100%; /* Full width */
+            height: 100%; /* Full height */
+            overflow: auto; /* Enable scroll if needed */
+            background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 700px;
+        }
+
+        .modal-content, #caption {
+            animation-name: zoom;
+            animation-duration: 0.6s;
+        }
+
+        @keyframes zoom {
+            from {transform:scale(0)}
+            to {transform:scale(1)}
+        }
+
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #bbb;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎨 K-1 프로젝트: 상상, 생성, 실현! 🚀</h1>
+            <p>미술로 여는 미래! AI와 3D 프린팅으로 나만의 예술 세계를 펼칠 중학교 아티스트를 찾습니다!</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="introduction" class="fade-in-scroll">
+            <h2>✨ 프로젝트 소개: 거인의 어깨 위에서 펼치는 예술 ✨</h2>
+            <div class="quote">
+                "AI라는 거인은 이미 우리 곁에 와 있습니다. 우리는 이 거인에게 자리를 내주는 것이 아니라, 그의 어깨 위에 올라타 혼자서는 가보지 못했던 더 멀고 넓은 예술의 세계를 바라보려 합니다. 문학적 사유로 상상하고(Imagine), AI로 생성하며(Generate), 3D로 실현하는 (Realize) 이 과정은 오직 우리만이 할 수 있는 대체 불가능한 꿈의 기록이 될 것입니다."
+            </div>
+            <p>2026학년도 계원예술중학교 미술부에서 야심차게 준비한 <span class="highlight">K-1 프로젝트</span>는 단순한 미술 교육을 넘어, <span class="highlight">인문학적 상상력</span>과 <span class="highlight">최첨단 AI 및 3D 기술</span>을 융합하여 여러분을 미래의 예술가로 성장시킬 특별한 기회입니다. 기존의 한계를 뛰어넘어, 나만의 독창적인 작품을 창조하고 전시하는 짜릿한 경험을 선사할 것입니다!</p>
+        </section>
+
+        <section id="why-participate" class="fade-in-scroll">
+            <h2>🌟 왜 K-1 프로젝트에 참여해야 할까요? 🌟</h2>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <span class="icon">💡</span>
+                    <h4>나만의 예술 세계 완성</h4>
+                    <p>머릿속 상상력을 AI라는 강력한 도구로 구체화하고, 3D 프린팅으로 현실화하여 세상에 단 하나뿐인 나만의 작품을 만듭니다.</p>
+                </div>
+                <div class="grid-item">
+                    <span class="icon">🎓</span>
+                    <h4>예고 진학을 위한 특별한 포트폴리오</h4>
+                    <p>아이디어 스케치부터 AI 협업, 최종 전시까지의 전 과정을 기록하며, 다른 학생들과 차별화된 'AI 활용 능력'이 담긴 포트폴리오를 완성합니다. 예술고 진학, 대입 등 입시에서 독보적인 경쟁력을 갖추세요!</p>
+                </div>
+                <div class="grid-item">
+                    <span class="icon">🔮</span>
+                    <h4>미래 예술가로서의 자신감</h4>
+                    <p>AI를 능숙하게 다루는 법을 배우고, 전문가 상담을 통해 AI 시대 미술 전공자의 비전을 확인하며 진로에 대한 막연한 불안감을 확신과 설렘으로 바꿉니다.</p>
+                </div>
+                <div class="grid-item">
+                    <span class="icon">🏆</span>
+                    <h4>"진짜 작가"가 되는 성취감</h4>
+                    <p>내 작품이 액자에 걸리고, 엽서나 키링 같은 '굿즈'로 탄생하는 과정을 경험합니다. 전시회를 통해 관객과 소통하며 작품의 가치를 인정받는 진정한 아티스트의 자부심을 느껴보세요!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="curriculum" class="fade-in-scroll">
+            <h2>👩‍🎨 프로젝트 커리큘럼: 창의적 여정 👨‍🎨</h2>
+            <p>총 11주간 진행되는 K-1 프로젝트는 4단계의 체계적인 과정을 통해 여러분의 잠재력을 최대한 이끌어냅니다.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h4>1단계: Imagine 💭 (2주)</h4>
+                        <p><strong>독서 기반 발상:</strong> 문학 작품을 깊이 읽고 핵심 키워드를 추출하여 시각적 모티브를 찾습니다. 비주얼 마인드맵을 통해 나만의 예술적 아이디어를 발전시켜 작품 기획서를 완성합니다.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h4>2단계: Generate 🖼️ (5주)</h4>
+                        <p><strong>AI 디지털 구현:</strong> 생성형 AI(Stable Diffusion 등)를 활용하여 상상했던 세계관을 고해상도 이미지로 구현합니다. 캐릭터 일관성 유지, 배경 확장(Outpainting), 세밀한 수정(Inpainting), 디테일 완성(Upscaling) 등 AI 아트의 모든 기술을 배우며 나만의 디지털 아트워크를 제작합니다. <span class="highlight">웹툰/애니메이션 스타일</span>과 <span class="highlight">실사 스타일</span> 등 다양한 화풍으로 작품을 만들어볼 수 있어요!</p>
+                        <div class="image-gallery">
+                            <img src="image1.jpg" alt="AI Generated Webtoon Style Character" onclick="openModal(this)">
+                            <img src="image3.jpg" alt="AI Generated Realistic Style Character" onclick="openModal(this)">
+                            <img src="image4.jpg" alt="AI Outpainting example 1" onclick="openModal(this)">
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h4>3단계: Realize 🗿 (2주)</h4>
+                        <p><strong>3D 입체화:</strong> 2단계에서 완성된 2D 디지털 아트워크를 3D 모델링하여 피규어 및 입체 오브제로 출력합니다. 3D 프린팅 실습과 후가공(채색 등)을 통해 상상 속 작품을 손으로 만질 수 있는 실물로 만듭니다. 
+                        </p>
+                        <div class="image-gallery">
+                             <img src="image2.jpg" alt="3D Printed Figurine Example" onclick="openModal(this)">
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h4>4단계: Share 🎉 (2주)</h4>
+                        <p><strong>전시 및 성과 공유:</strong> 완성된 작품을 인화하고 액자에 넣어 전시회에 참여합니다. 엽서, 키링 등 다양한 예술 굿즈를 직접 제작하고 판매하는 경험을 통해 예술 경제 활동을 체험하며, 관객과 소통하는 기회를 갖습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="fade-in-scroll">
+            <h2>🗓️ 추진 일정 (안) </h2>
+            <ul>
+                <li><strong>프로젝트 홍보 및 신청 학생 모집:</strong> ~4/17 (금) 📝</li>
+                <li><strong>사전 교육:</strong> ~4/24 (금) 🧑‍🏫</li>
+                <li><strong>1단계 (독서 기반 발상):</strong> 5/9, 5/16 (2회) 📚</li>
+                <li><strong>2단계 (AI 디지털 구현):</strong> 5/23, 5/30, 6/13, 6/20, 7/4 (5회) 💻</li>
+                <li><strong>3단계 (3D 입체화):</strong> 7/12, 7/26 (2회) 🖨️</li>
+                <li><strong>4단계 (전시 및 성과 공유):</strong> 8/1, 12월 중 (2회) 🖼️</li>
+                <li><strong>전공 상담:</strong> 별도 일정 (1:1 진학 컨설팅 포함) 🗣️</li>
+            </ul>
+        </section>
+
+        <section id="target" class="fade-in-scroll">
+            <h2>👥 모집+환영 </h2>
+            <h3>🚀 미래의 아티스트, 바로 여러분입니다!</h3>
+            <ul>
+                <li><strong>대상:</strong> 계원예술중학교 미술부 재학생 중 희망자 <span class="highlight">10~15명 내외</span></li>
+                <li><strong>수업 기간:</strong> 총 11주 (주 1회, 회당 2~3시간)</li>
+                <li><strong>장소:</strong> 계원예술중학교 멀티미디어실 및 벽강갤러리</li>
+            </ul>
+        </section>
+        
+        <div class="button-group fade-in-scroll">
+            <a href="#" class="button" onclick="alert('신청 페이지로 이동합니다! (현재는 가상 링크입니다)')">지금 바로 K-1 프로젝트 신청하기! ✨</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 계원예술중학교 미술부. All rights reserved. </p>
+        <p>문의: 김향남 선생님</p>
+    </footer>
+
+    <div id="myModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img01">
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation (if applicable)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for fade-in-scroll effect
+        const fadeInElements = document.querySelectorAll('.fade-in-scroll');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        fadeInElements.forEach(element => {
+            observer.observe(element);
+        });
+
+        // Image Modal functionality
+        var modal = document.getElementById("myModal");
+        var modalImg = document.getElementById("img01");
+        var span = document.getElementsByClassName("close")[0];
+
+        function openModal(element) {
+            modal.style.display = "block";
+            modalImg.src = element.src;
+        }
+
+        span.onclick = function() { 
+            modal.style.display = "none";
+        }
+
+        modal.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
